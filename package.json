@@ -1,0 +1,12 @@
+{
+  "name": "parallel-books-seo",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "build": "node generator.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
